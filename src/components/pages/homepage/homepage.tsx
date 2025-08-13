@@ -1,11 +1,9 @@
-import React from "react";
-import Hero from "./hero/hero";
-import Login from "./login/login";
-import Signup from "./signup/signup";
 import MarqueeBar from "@/components/common/marqueeBar/marqueeBar";
 import BmiPage from "../bmi-page/bmiPage";
-import Videopage from "../videopgae/videopage";
+import GetYourPlanToday from "../getYourPlanToday/getYourPlanToday";
 import Price from "../price/price";
+import Videopage from "../videopgae/videopage";
+import Hero from "./hero/hero";
 const Homepage = () => {
   return (
     <div className="homepage_design">
@@ -14,6 +12,7 @@ const Homepage = () => {
       <BmiPage />
       <Price/>
       <Videopage/>
+      <GetYourPlanToday/>
     </div>
   );
 };
